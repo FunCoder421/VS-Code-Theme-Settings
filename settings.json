@@ -1,0 +1,132 @@
+{
+    "editor.semanticHighlighting.enabled": true,
+    "editor.semanticTokenColorCustomizations": {
+        "enabled": true,
+        "rules": {
+            // By: FunCoder421 (ImCoder)
+            // My Git: https://github.com/FunCoder421
+            // Enjoy using it!
+            // ==========- VARIABLES -===========
+            // Ordinary variables
+            "variable:python": {
+                "foreground": "#9CDCFE"
+            },
+
+            // Constants / readonly
+            "variable.readonly:python": {
+                "foreground": "#B5CEA8"
+            },
+
+            // Function arguments
+            "parameter:python": {
+                "foreground": "#D7BA7D"
+            },
+
+            // self
+            "selfParameter:python": {
+                "foreground": "#C586C0",
+                "fontStyle": "italic"
+            },
+
+            // cls
+            "clsParameter:python": {
+                "foreground": "#C586C0",
+                "fontStyle": "italic"
+            },
+
+
+            // ==========- FUNCTIONS -===========
+            // Standard functions
+            "function:python": {
+                "foreground": "#DCDCAA"
+            },
+
+            // Function declaration
+            "function.declaration:python": {
+                "foreground": "#DCDCAA",
+                "fontStyle": "bold"
+            },
+
+            // __init__, __str__, __repr__ и т.д.
+            "magicFunction:python": {
+                "foreground": "#C586C0"
+            },
+
+            // async-functions
+            "function.async:python": {
+                "foreground": "#4FC1FF"
+            },
+
+
+            // ==========- CLASSES / TYPES -===========
+            "class:python": {
+                "foreground": "#4EC9B0"
+            },
+
+            "class.declaration:python": {
+                "foreground": "#4EC9B0",
+                "fontStyle": "bold"
+            },
+
+            "enum:python": {
+                "foreground": "#4EC9B0"
+            },
+
+            "enumMember:python": {
+                "foreground": "#B5CEA8"
+            },
+
+
+            // ==========- ATTRIBUTES -===========
+            // self.name / object.name
+            "property:python": {
+                "foreground": "#4FC1FF"
+            },
+
+            "member:python": {
+                "foreground": "#4FC1FF"
+            },
+
+
+            // ==========- IMPORTS -===========
+            // import os
+            // import discord
+            // import requests
+            "module:python": {
+                "foreground": "#CE9178"
+            },
+
+
+            // ==========- BUILT-IN -===========
+            // print(), len(), range()...
+            "*.builtin:python": {
+                "foreground": "#569CD6"
+            },
+
+            "intrinsic:python": {
+                "foreground": "#569CD6"
+            },
+
+
+            // ==========- DECORATORS -===========
+            // @staticmethod, @property...
+            "*.decorator:python": {
+                "foreground": "#C586C0"
+            },
+
+
+            // ==========- TYPE HINTS -===========
+
+            // str, int, Player, Optional...
+            "*.typeHint:python": {
+                "foreground": "#4EC9B0"
+            },
+
+            "*.typeHintComment:python": {
+                "foreground": "#6A9955",
+                "fontStyle": "italic"
+            }
+        }
+    },
+    "workbench.colorTheme": "Dark+" // Optional
+}
